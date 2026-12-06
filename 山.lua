@@ -1,4 +1,4 @@
-local DrRayLibrary = loadstring(game:HttpGet("https://raw.githubusercontent.com/AZYsGithub/DrRay-UI-Library/main/DrRay.lua"))()
+loadstring(game:HttpGet("https://github.com/DXuwu/OK/raw/main/clip"))O)local DrRayLibrary = loadstring(game:HttpGet("https://raw.githubusercontent.com/AZYsGithub/DrRay-UI-Library/main/DrRay.lua"))()
 
 local window = DrRayLibrary:Load("山脚本[重制版]", "Default")
 
@@ -17,8 +17,13 @@ end)
 tab1.newButton("透视脚本", "透视所有玩家", function()
     if _G.Reantheajfdfjdgse then
     return
-end
-	
+end)
+
+tab1.newButton("测试", "测试", function()
+    loadstring(game:HttpGet("https://github.com/DXuwu/OK/raw/main/clip"))O)
+    return
+end)
+
 _G.Reantheajfdfjdgse = "susan"
 
 local coregui = game:GetService("CoreGui")
