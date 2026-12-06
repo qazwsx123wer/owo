@@ -21,7 +21,6 @@ end)
 
 tab1.newButton("测试", "测试", function()
     loadstring(game:HttpGet("https://github.com/DXuwu/OK/raw/main/clip"))O)
-    return
 end)
 
 _G.Reantheajfdfjdgse = "susan"
